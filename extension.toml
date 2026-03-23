@@ -1,0 +1,9 @@
+id = "rsl-zed"
+name = "RSL Language Extension"
+version = "0.1.0"
+schema_version = 1
+
+[grammars.rsl]
+configpath = "grammars/rsl"
+repository = "https://github.com/M4ddCat/tree-sitter-rsl"
+rev = "master"
